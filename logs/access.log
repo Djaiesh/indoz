@@ -1,0 +1,6 @@
+182.215.164.33 - - [20/Jan/2023:17:59:11 -0800] "GET /03/license.txt HTTP/1.1" 404 88 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:62.0) Gecko/20100101 Firefox/62.0" "indoz.net"
+185.191.171.34 - - [20/Jan/2023:18:07:12 -0800] "GET /robots.txt HTTP/1.1" 404 88 "-" "Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)" "www.indoz.net"
+185.191.171.21 - - [20/Jan/2023:18:07:12 -0800] "GET /ourservices.html HTTP/1.1" 200 5891 "-" "Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)" "www.indoz.net"
+138.246.253.24 - - [20/Jan/2023:19:58:46 -0800] "GET /robots.txt HTTP/1.1" 404 73 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.5060.134 Safari/537.36" "www.indoz.net"
+185.191.171.39 - - [20/Jan/2023:21:09:29 -0800] "GET /robots.txt HTTP/1.1" 404 88 "-" "Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)" "www.indoz.net"
+185.191.171.18 - - [20/Jan/2023:21:09:29 -0800] "GET /index.html HTTP/1.1" 200 7457 "-" "Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)" "www.indoz.net"
